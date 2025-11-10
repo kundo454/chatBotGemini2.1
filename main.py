@@ -47,7 +47,7 @@ def main():
 
         if user_input == "reset":
             chat.reset()
-            print("🧹 Conversación reiniciada.")
+            print("🧹 Conversación reiniciada!.")
             continue
 
         if user_input == "salir":
