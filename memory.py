@@ -14,10 +14,6 @@ class ConversationMemory:
     def add_model(self, content: str):
         self._messages.append({"role": "model", "content": content})
 
-    #def add_user_message(self, content: str):
-    #    """Alias para add_user para compatibilidad"""
-    #    self.add_user(content)
-
     def get(self) -> List[Dict[str, str]]:
         return list(self._messages)
     

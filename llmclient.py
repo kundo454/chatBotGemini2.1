@@ -15,11 +15,11 @@ class GeminiClient:
             system_prompt: str,
             history: List[Dict[str, str]],
             user_message: str,
-            max_retries: int,  # <-- corregido
+            max_retries: int,   
             timeout_seconds: int
     ) -> str:
-        attempt = 0  # <-- corregido
-        last_error: Optional[Exception] = None  # <-- corregido
+        attempt = 0   
+        last_error: Optional[Exception] = None  
 
         convo = self.model.start_chat(
             history=[{"role": "user", "parts": system_prompt}]
